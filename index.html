@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FaceOff — Two-player guessing game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<canvas id="dots" width="26" height="26" hidden></canvas>
+<header><nav>
+<div class="brand"><svg viewBox="0 0 54 46" width="50" aria-hidden="true">
+<rect x="4" y="5" width="30" height="36" rx="9" fill="#af91ff" transform="rotate(-12 19 23)"/>
+<g transform="rotate(10 34 23)"><rect x="18" y="4" width="32" height="38" rx="10" fill="#8961ff" stroke="#171627" stroke-width="3"/>
+<g fill="white"><ellipse cx="28" cy="21" rx="4.6" ry="7"/><ellipse cx="40" cy="21" rx="4.6" ry="7"/></g>
+<g fill="#1b1434"><circle cx="27" cy="22" r="2.6"/><circle cx="39" cy="22" r="2.6"/></g>
+<path d="M30 31q4 4 8 0" fill="none" stroke="white" stroke-linecap="round" stroke-width="2"/></g></svg>Face<span>Off</span></div>
+<button id="help" aria-label="How to play"><i data-i="circle-help"></i><span>How to play</span></button>
+<button id="sound" aria-label="Mute sound"><i data-i="volume-2"></i></button>
+<button class="primary" id="invite"><i data-i="link-2"></i>Invite friend</button>
+</nav></header>
+<main>
+<section id="board">
+<div class="heading"><h1 id="prompt">Choose your character</h1><span id="count"></span></div>
+<div id="grid"></div>
+</section>
+<aside>
+<section class="panel match">
+<div class="row"><h2><i data-i="users-round"></i>Players</h2><span id="players"></span></div>
+<div class="pair"><div><div class="secret" id="mine"></div><b>You</b></div><em>VS</em><div><div class="secret" id="theirs"></div><b>Opponent</b></div></div>
+<div id="status" role="status"></div>
+<div id="actions"></div>
+</section>
+<section class="panel chat">
+<h2><i data-i="messages-square"></i>Game chat</h2>
+<div id="messages" aria-live="polite"></div>
+<form><input aria-label="Message" maxlength="300" placeholder="Type a message…" autocomplete="off"><button class="primary" aria-label="Send"><i data-i="send-horizontal"></i></button></form>
+</section>
+</aside>
+</main>
+<dialog><button id="close" aria-label="Close"><i data-i="x"></i></button><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

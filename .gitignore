@@ -1,0 +1,5 @@
+node_modules/
+output/
+progress.md
+.env
+.env.*

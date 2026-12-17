@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: faceoff-game
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /
